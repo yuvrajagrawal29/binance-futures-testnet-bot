@@ -1,0 +1,5 @@
+2026-07-02 21:35:56 | INFO     | Submitting order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2026-07-02 21:35:56 | INFO     | REQUEST  POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1783008356688, 'recvWindow': 5000}
+2026-07-02 21:35:58 | INFO     | RESPONSE POST /fapi/v1/order | status=400 | body={"code":-2019,"msg":"Margin is insufficient."}
+2026-07-02 21:35:58 | ERROR    | Binance API error on POST /fapi/v1/order: code=-2019 msg=Margin is insufficient.
+2026-07-02 21:35:58 | ERROR    | Binance API error: Margin is insufficient. | binance_code=-2019 | http_status=400
